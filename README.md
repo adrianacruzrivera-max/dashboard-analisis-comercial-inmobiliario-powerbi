@@ -17,7 +17,15 @@ Construir un dashboard interactivo que permita responder:
 
 ---
 
-## 📊 Vista del dashboard
+## 🧰 Herramientas
+
+- **Power BI Desktop**: Power Query, modelo estrella, DAX (CALCULATE, inteligencia de tiempo) y visualización
+- **Jupyter Notebook**: documentación del proyecto
+- **Excel/CSV**: fuente de datos
+
+---
+
+## 📊 Dashboard
 
 ### 1️⃣ Overview Ejecutivo
 ![Overview Ejecutivo](overview.jpeg)
@@ -30,33 +38,7 @@ Construir un dashboard interactivo que permita responder:
 
 ---
 
-## 💡 Hallazgos principales
-
-| Métrica | Valor |
-|---|---|
-| Ingreso Total | $6.012.502.170 |
-| Cantidad de Ventas | 8.500 |
-| Ticket Promedio | $707.353 |
-| Comisión Total | $200.627.166 |
-| Crecimiento YoY (2024 vs 2023) | +11,1 % |
-
-- **Casa** es el tipo de propiedad con más ingresos (37 %), **Departamento** el más vendido (5.105 ventas) pero con el ticket más bajo, y **Comercial** el de mayor ticket ($1,8 M).
-- **Ciudad de México** genera el 54 % de los ingresos, aunque **Bogotá** tiene más ventas.
-- El canal **Corredor** concentra el 73 % de los ingresos.
-- Los clientes de **primera vez** aportan el 63 % de los ingresos.
-- Las ventas muestran **estacionalidad**, con picos en marzo–abril y septiembre–noviembre.
-- El **77 %** de los clientes realizó más de una compra; las cohortes de 2023 son las más fieles (85 % de recompra frente a 52 % en 2024), y 2023-03 y 2023-04 son las que más ventas e ingresos generan.
-
-## 🚀 Recomendaciones
-
-- Priorizar la comercialización de **Casa** y **Comercial**, que generan más ingreso por venta.
-- Fortalecer el canal **Directo** para reducir la dependencia de corredores.
-- Desarrollar los segmentos **Inversionista** y **Alto patrimonio**.
-- Reforzar el **seguimiento posventa** para impulsar la segunda compra en las cohortes recientes.
-
----
-
-## 🛠️ Proceso
+## 🛠️ Análisis y proceso
 
 1. **Limpieza de datos (Power Query):** validación de tipos, nulos y duplicados; corrección de configuración regional en `porcentaje_comision`.
 2. **Tabla calendario `dim_fecha`:** creada con `CALENDAR` + `ADDCOLUMNS`, con rango dinámico y marcada como tabla de fechas.
@@ -92,6 +74,34 @@ CALCULATE (
 
 ---
 
+## 💡 Resultados
+
+| Métrica | Valor |
+|---|---|
+| Ingreso Total | $6.012.502.170 |
+| Cantidad de Ventas | 8.500 |
+| Ticket Promedio | $707.353 |
+| Comisión Total | $200.627.166 |
+| Crecimiento YoY (2024 vs 2023) | +11,1 % |
+
+- **Casa** es el tipo de propiedad con más ingresos (37 %), **Departamento** el más vendido (5.105 ventas) pero con el ticket más bajo, y **Comercial** el de mayor ticket ($1,8 M).
+- **Ciudad de México** genera el 54 % de los ingresos, aunque **Bogotá** tiene más ventas.
+- El canal **Corredor** concentra el 73 % de los ingresos.
+- Los clientes de **primera vez** aportan el 63 % de los ingresos.
+- Las ventas muestran **estacionalidad**, con picos en marzo–abril y septiembre–noviembre.
+- El **77 %** de los clientes realizó más de una compra; las cohortes de 2023 son las más fieles (85 % de recompra frente a 52 % en 2024), y 2023-03 y 2023-04 son las que más ventas e ingresos generan.
+
+---
+
+## 🚀 Recomendaciones
+
+- Priorizar la comercialización de **Casa** y **Comercial**, que generan más ingreso por venta.
+- Fortalecer el canal **Directo** para reducir la dependencia de corredores.
+- Desarrollar los segmentos **Inversionista** y **Alto patrimonio**.
+- Reforzar el **seguimiento posventa** para impulsar la segunda compra en las cohortes recientes.
+
+---
+
 ## 📁 Estructura del repositorio
 
 | Archivo | Descripción |
@@ -100,6 +110,8 @@ CALCULATE (
 | `S11_Estudiante_Proyecto_InmobiliarioGrupoAndes.ipynb` | Notebook con la documentación del proyecto |
 | `overview.jpeg`, `comercial.jpeg`, `cohortes.jpeg` | Capturas del dashboard |
 | `README.md` | Este documento |
+
+---
 
 ## 📂 Datasets
 
@@ -114,5 +126,6 @@ CALCULATE (
 
 ## 👩‍💻 Autora
 
-**Adriana Cruz**
-Data Analyst en formación | TripleTen
+**Adriana Cruz Rivera**
+Analista de BI y Control de Gestión | Power BI · SQL · Python · Excel avanzado
+[LinkedIn](https://www.linkedin.com/in/adrianacruzrivera) · [GitHub](https://github.com/adrianacruzrivera-max)
